@@ -1,0 +1,6 @@
+google-adk==1.26.0
+python-dotenv
+requests
+beautifulsoup4
+python-pptx
+lxml
